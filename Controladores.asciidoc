@@ -1,0 +1,18 @@
+Controladores con REST y arquitectura con JSON
+
+
+Controller     Tecnologia html, js   |
+
+                ------------------   |   --------------      --------------------------------
+                -      View      - <-|-> - Controller - <--> -             Model            -
+                ------------------   |   --------------      -  ---------------  ------------
+                                                             -  -Transaccional-  - Prestamo -
+                                                             -  ---------------  ------------
+                                                             -         |               |    -
+                                                             -         -----------------    -
+                                                             -------------------|------------
+                                                                                |
+                                                                               (_)<-BD
+
+View y controller va el JSON
+Model es el DAO
